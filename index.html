@@ -18,15 +18,20 @@
 
     <nav>
       <a class="active" href="#inicio">Início</a>
+      <a href="#integrantes">Integrantes</a>
       <a href="#historia">História</a>
       <a href="#mundo">Mundo</a>
-      <a href="#gameplay">Gameplay</a>
       <a href="#personagem">Personagem</a>
       <a href="#missoes">Missões</a>
-      <a href="#download">Download</a>
+      <a href="#livro">Livro oficial</a>
+      <a href="#jogar">Jogar</a>
     </nav>
 
-    <a class="nav-button" href="#download">JOGUE AGORA</a>
+    <div class="mobile-nav" aria-label="Atalhos">
+      <a class="nav-button" href="#livro">Livro oficial</a>
+      <a class="nav-button" href="#integrantes">Integrantes</a>
+    </div>
+    <a class="nav-button" href="https://www.roblox.com/pt/games/92760426557370/Town-Rise" target="_blank" rel="noopener noreferrer">JOGUE AGORA</a>
   </header>
 
   <main>
@@ -60,6 +65,45 @@
 
 </div>
       <div class="scroll">↓ <span>ROLE PARA EXPLORAR</span></div>
+    </section>
+
+    <section id="integrantes" class="section team" aria-labelledby="team-title">
+      <div class="team-heading">
+        <h2 id="team-title">Integrantes</h2>
+        <p>A equipe por trás de TownRise.</p>
+      </div>
+      <ul class="team-grid" role="list">
+        <li class="team-card">
+          <div class="team-photo" aria-hidden="true"><img src="assets/retrato-praia.jpg" alt="" loading="lazy" style="--photo-width: 122%; --face-x: 58%; --face-y: 52%"></div>
+          <h3>Giovanni Almeida</h3>
+          <p>Programação web e design</p>
+        </li>
+        <li class="team-card">
+          <div class="team-photo" aria-hidden="true"><img src="assets/joao-moreira.webp" alt="" loading="lazy" style="--photo-width: 175%; --face-x: 55%; --face-y: 37%"></div>
+          <h3>João Moreira</h3>
+          <p>Escrita e desenvolvimento do livro oficial</p>
+        </li>
+        <li class="team-card">
+          <div class="team-photo" aria-hidden="true"><img src="assets/kaua.webp" alt="" loading="lazy" style="--photo-width: 125%; --face-x: 50%; --face-y: 37%"></div>
+          <h3>Kauã Colin</h3>
+          <p>Programação do jogo</p>
+        </li>
+        <li class="team-card">
+          <div class="team-photo" aria-hidden="true"><img src="assets/retrato-espelho.jpg" alt="" loading="lazy" style="--photo-width: 130%; --face-x: 44%; --face-y: 48%"></div>
+          <h3>João Alcântara</h3>
+          <p>Desenvolvimento da HQ</p>
+        </li>
+        <li class="team-card">
+          <div class="team-photo" aria-hidden="true"><img src="assets/gabriela.webp" alt="" loading="lazy" style="--photo-width: 170%; --face-x: 49%; --face-y: 40%"></div>
+          <h3>Gabriela</h3>
+          <p>Desenho e pixel art</p>
+        </li>
+        <li class="team-card">
+          <div class="team-photo" aria-hidden="true"><img src="assets/pedro-henrique.webp" alt="" loading="lazy" style="--photo-width: 126%; --face-x: 46%; --face-y: 57%"></div>
+          <h3>Pedro Henrique</h3>
+          <p>Programação do jogo</p>
+        </li>
+      </ul>
     </section>
 
     <section id="historia" class="section story">
@@ -122,8 +166,8 @@
     </section>
 
     <section id="missoes" class="section disasters">
-      <div class="section-label">05 / DESASTRES NATURAIS</div>
       <div class="disaster-content">
+        <div class="section-label">05 / DESASTRES NATURAIS</div>
         <h2>A natureza<br>não espera.</h2>
         <p>Durante certas partes do jogo, fortes tempestades e enchentes fazem rios transbordarem, destroem estradas e deixam moradores presos em suas casas.</p>
         <div class="mission-list">
@@ -134,15 +178,31 @@
       </div>
     </section>
 
-    <section id="download" class="section download">
-      <div class="section-label">06 / DOWNLOAD</div>
-      <div class="disaster-content">
-        <h2>Instale<br><em>Townrise</em></h2>
-        <p>Sua aventura começa aqui! Baixe Townrise e ajude a reconstruir uma cidade devastada, trazendo esperança de volta a cada morador.</p>
-          <a class="download-button" href="https://github.com/giovannialm/Townrise2/releases/download/Townrise/Townrise-Windows.zip" target="_blank" rel="noopener noreferrer">
-        BAIXAR PARA WINDOWS<span> ↓ </span>
-          </a>
+    <section id="livro" class="section official-book" aria-labelledby="book-title">
+      <div class="book-intro">
+        <img class="book-cover" src="assets/townrise-capa.webp"
+          alt="Capa do livro TownRise" width="459" height="594" loading="lazy">
+        <div>
+          <div class="section-label">LIVRO OFICIAL</div>
+          <h2 id="book-title">TownRise<br><em>Depois da tempestade, a esperança floresce</em></h2>
+          <p>Uma história sobre reconstrução, solidariedade e novos começos.</p>
+          <a class="primary-button book-pdf-link" href="assets/townrise-livro-oficial.pdf">Abrir PDF</a>
         </div>
+      </div>
+      <details class="book-reader">
+        <summary>Ler no site</summary>
+        <iframe src="assets/townrise-livro-oficial.pdf" title="Livro oficial de TownRise em PDF" loading="lazy"></iframe>
+      </details>
+    </section>
+
+    <section id="jogar" class="section play">
+      <div class="disaster-content">
+        <div class="section-label">06 / JOGAR</div>
+        <h2>Jogue TownRise<br><em>no Roblox</em></h2>
+        <p>Explore a cidade, ajude os moradores e participe da reconstrução depois da tempestade.</p>
+        <a class="primary-button" href="https://www.roblox.com/pt/games/92760426557370/Town-Rise" target="_blank" rel="noopener noreferrer">
+          JOGAR NO ROBLOX
+        </a>
       </div>
     </section>
 
@@ -171,6 +231,24 @@
 
 
   <script>
+    document.addEventListener("click", (event) => {
+      const link = event.target.closest('a[href^="#"]');
+      if (!link || event.defaultPrevented || event.button !== 0 ||
+          event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+      const section = document.getElementById(link.hash.slice(1));
+      if (!section) return;
+
+      event.preventDefault();
+      if (window.location.hash) {
+        history.replaceState(history.state, "", location.pathname + location.search);
+      }
+
+      section.setAttribute("tabindex", "-1");
+      section.focus({ preventScroll: true });
+      section.scrollIntoView();
+    });
+
     const sections = document.querySelectorAll("section[id]");
     const links = document.querySelectorAll("nav a");
     const observer = new IntersectionObserver((entries) => {

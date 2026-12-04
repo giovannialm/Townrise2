@@ -276,6 +276,9 @@ nav a:hover::after {
 
 .primary-button {
     display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
 
     gap: 20px;
 
@@ -687,8 +690,10 @@ em {
 
 .disaster-content {
     max-width: 650px;
+}
 
-    margin: 45px 0 0 10vw;
+.disaster-content .section-label {
+    margin-bottom: 28px;
 }
 
 .disaster-content p {
@@ -703,6 +708,10 @@ em {
 
 
 /* Lista de missões */
+
+.play .primary-button {
+    margin-top: 0;
+}
 
 .mission-list {
     display: grid;
@@ -873,5 +882,239 @@ footer .brand {
         flex-direction: column;
 
         align-items: flex-start;
+    }
+}
+/* Livro oficial */
+
+.navbar nav {
+    gap: clamp(10px, 1.2vw, 24px);
+}
+
+.navbar nav a,
+.navbar .nav-button {
+    white-space: nowrap;
+}
+
+.navbar .mobile-nav {
+    display: none;
+}
+
+.official-book {
+    background: #17221e;
+    scroll-margin-top: 82px;
+}
+
+.book-intro {
+    display: grid;
+    grid-template-columns: minmax(160px, 280px) minmax(0, 560px);
+    align-items: center;
+    gap: clamp(24px, 5vw, 72px);
+}
+
+.book-cover {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+.official-book .section-label {
+    position: static;
+    margin-bottom: 16px;
+}
+
+.official-book h2 {
+    font-size: clamp(30px, 4.5vw, 64px);
+}
+
+.official-book p {
+    margin-top: 20px;
+    color: var(--muted);
+    line-height: 1.65;
+}
+
+.book-pdf-link {
+    display: inline-block;
+    margin-top: 24px;
+}
+
+.book-reader {
+    max-width: 912px;
+    margin-top: 32px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+}
+
+.book-reader summary {
+    padding: 16px 18px;
+    cursor: pointer;
+}
+
+.book-reader iframe {
+    display: block;
+    width: 100%;
+    height: min(75vh, 760px);
+    border: 0;
+    border-radius: 0 0 8px 8px;
+}
+
+@media (max-width: 1100px) {
+    .navbar nav,
+    .navbar .nav-button {
+        display: none;
+    }
+
+    .navbar .mobile-nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 6px;
+    }
+
+    .navbar .mobile-nav .nav-button {
+        display: inline-block;
+        padding: 8px;
+        font-size: 11px;
+        text-transform: uppercase;
+    }
+}
+
+@media (max-width: 600px) {
+    .book-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .book-cover {
+        width: min(100%, 220px);
+    }
+}
+
+/* Integrantes */
+
+.team {
+    scroll-margin-top: 82px;
+    text-align: center;
+    background: radial-gradient(ellipse at 50% 8%, #26382e, transparent 70%), #101815;
+    border-block: 1px solid #c7af882e;
+}
+
+.team-heading {
+    margin: 0 auto 44px;
+}
+
+.team-heading h2 {
+    font-size: clamp(40px, 6vw, 84px);
+    color: var(--cream);
+}
+
+.team-heading p {
+    margin-top: 12px;
+    font-size: 16px;
+    color: var(--muted);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: clamp(12px, 2vw, 26px);
+    max-width: 1180px;
+    margin: 0 auto;
+    list-style: none;
+}
+
+.team-card {
+    display: grid;
+    justify-items: center;
+    align-content: start;
+    min-width: 0;
+    padding: clamp(11px, 1.6vw, 22px);
+    border: 1px solid #d7bc9738;
+    border-radius: 90px 90px 18px 18px;
+    background: linear-gradient(168deg, #314238, #17211c 80%);
+    box-shadow: 0 14px 30px #070c0950;
+    transition: transform 240ms ease, border-color 240ms ease;
+}
+
+.team-card h3 {
+    display: grid;
+    align-content: center;
+    min-height: 2.5em;
+    margin-top: 18px;
+    font-size: 17px;
+    line-height: 1.25;
+    color: var(--cream);
+}
+
+.team-card p {
+    margin-top: 7px;
+    font-size: 14px;
+    line-height: 1.4;
+    color: var(--accent);
+}
+
+.team-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+}
+
+.team-photo {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 100%;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border: 1px solid #d7bc9770;
+    border-radius: 50%;
+    background: radial-gradient(circle at 50% 30%, #35483c, #15201a 75%);
+    box-shadow: 0 0 0 5px #d7bc9710;
+}
+
+.team-photo:empty::before {
+    content: "";
+    width: 45%;
+    height: 55%;
+    background:
+        radial-gradient(circle at 50% 24%, var(--accent) 0 20%, transparent 22%),
+        radial-gradient(ellipse 47% 34% at 50% 82%, var(--accent) 95%, transparent);
+    opacity: .55;
+}
+
+.team-photo img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: block;
+    width: var(--photo-width, 100%);
+    height: auto;
+    transform: translate(calc(-1 * var(--face-x, 50%)), calc(-1 * var(--face-y, 50%)));
+}
+
+@media (max-width: 900px) {
+    .team-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        max-width: 555px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar .brand img {
+        width: min(145px, 36vw);
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 340px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .team-card {
+        transition: none;
+    }
+
+    .team-card:hover {
+        transform: none;
     }
 }
