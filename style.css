@@ -972,12 +972,6 @@ footer .brand {
         gap: 6px;
     }
 
-    .navbar .mobile-nav .nav-button {
-        display: inline-block;
-        padding: 8px;
-        font-size: 11px;
-        text-transform: uppercase;
-    }
 }
 
 @media (max-width: 600px) {
@@ -1117,4 +1111,95 @@ footer .brand {
     .team-card:hover {
         transform: none;
     }
+}
+
+/* Portfólio de identidade visual */
+.identity-page {
+    background: #201a1d;
+    color: #fff;
+}
+
+.identity-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px max(5vw, 16px);
+    border-bottom: 1px solid #513a42;
+}
+
+.identity-header .brand img {
+    width: clamp(120px, 18vw, 170px);
+}
+
+.identity-back {
+    color: #e1bd96;
+}
+
+.identity-main {
+    padding: clamp(32px, 6vw, 72px) 0;
+}
+
+.identity-main h1 {
+    margin: 0 16px 28px;
+    text-align: center;
+    font: 700 clamp(32px, 5vw, 64px)/1.1 "Playfair Display", Georgia, serif;
+}
+
+.identity-gallery {
+    max-width: 880px;
+    margin-inline: auto;
+}
+
+.identity-slide {
+    aspect-ratio: var(--slide-ratio);
+    overflow: hidden;
+}
+
+.identity-slide img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transform: translateY(var(--slide-offset));
+}
+
+
+.identity-card-spread {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0;
+}
+
+.identity-slide {
+    position: relative;
+    isolation: isolate;
+}
+
+/* Reuse the neighboring background to cover the screenshot's slide counter. */
+.identity-slide::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    background: var(--slide-image) left top / 100% auto no-repeat;
+    background-position-y: 53%;
+    clip-path: inset(2.5% 3.1% 91.1% 87.2% round 1.4vw);
+    pointer-events: none;
+}
+
+.identity-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.mobile-nav a {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px;
+    color: #c9ccc7;
+    font-size: 11px;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+    white-space: nowrap;
 }
